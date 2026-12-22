@@ -66523,5 +66523,733 @@
         }
       ]
     }
+  },
+  "20261222": {
+    "date": "20261222",
+    "sections": {
+      "조선": [
+        {
+          "title": "與 “계엄 당일 회의자료 내라” 대법 “직권남용”",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016806?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "검은 넥타이 맨 법관들 “대법원장 탄핵 깊은 유감”",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016809?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "“美정부·의회, 한국에 심각한 우려… 동맹 미래 위해선 어려운 대화도 나눠야”",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016811?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "“우리도 거리로” “진영 대결 땐 해볼만”… 탄핵 반전 노리는 여권",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016802?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "최민희 당원권 2년 정지에… 정청래 “그럼 金은 20년”",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016798?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "“불 났는데 물 가릴땐가”… 국힘 이번엔 ‘흙탕물’ 싸움",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016801?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "조희대측 “재판 불만으로 탄핵소추권 남용… 직무정지가 목적”",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016803?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "첫 권고안서 ‘공소취소’ 언급한 검찰미래위… “서해 피격, 수사 위법”",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016791?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "백운규 前 산업장관, 한양대 총장 지원",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016790?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "윤동윤 前 체신부 장관 별세",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016785?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[김대중 칼럼] 31%짜리 두 대통령의 한국 거래",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016712?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설] “탄핵은 소추권 남용”, 헌재도 과다한 탄핵소추 문제 지적했었다",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016715?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설] 계엄 때 親尹과 ‘판박이’ 빼닮은 민주당 요즘 모습",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016716?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "“한은 지방이전 신중”… 정부, 한달전 사실상 반대",
+          "url": "https://n.news.naver.com/article/newspaper/023/0004016744?date=20261222",
+          "showUrl": false
+        }
+      ],
+      "중앙": [
+        {
+          "title": "아직도 ‘지지율 60%’ 시대 사는 당청",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574264?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "“탄핵, 깊은 유감” 전국 법관대표 비판수위 높였다",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574266?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사진] 인사하는 김민석, 시계보는 대통령",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574272?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "한준호 데뷔날도 밖으로 돈 국힘",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574270?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "조희대 측, 헌재에 132쪽 답변서…“직무정지 위한 탄핵, 각하해야”",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574268?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "‘李 후배’ 중앙대생들 “탄핵 규탄”…전국 대학 ‘수퍼위크’ 됐다",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574300?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "“탄핵이 응징 수단 됐다”…‘결의안 가결’ 李 모교 중앙대도 분노",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574194?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "여당 “계엄 때 회의록 내라” 법원행정처장 “이건 직권남용”",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574257?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사진] 법원행정처장 흘겨보는 법무장관",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574263?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "수사지원단장 사의…조작기소 특검, 개소식 날도 구인난",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574261?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "이 대통령 ‘선택적 모병제’ 언급에…드론·위성 기술부사관 3000명 모집",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574254?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "日총리 몰래 오바마 수신호…MB 전용기서 ‘만세 삼창’ 터졌다",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003568030?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[시론] 대법원장 탄핵소추가 헌법 질서 반하는 이유",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574260?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설] 탄핵 반대 민심 외면하는 이 대통령의 선택적 리더십",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574271?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설] “위헌적 탄핵소추권 남용” 여부, 헌재는 신속히 판단해야",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574269?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "한은 흔드는 정부…지방 이전 이어 서민금융 출연 검토",
+          "url": "https://n.news.naver.com/article/newspaper/025/0003574231?date=20261222",
+          "showUrl": false
+        }
+      ],
+      "동아": [
+        {
+          "title": "“대통령 동문께 묻습니다, 후배에 이정표가 될수 있겠습니까”",
+          "url": "https://n.news.naver.com/article/newspaper/020/0003771503?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "조희대측 “직무정지 목적 정치 탄핵 효력정지를” 132쪽 답변 제출",
+          "url": "https://n.news.naver.com/article/newspaper/020/0003771472?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "계엄때 曺 회의록 제출 놓고… 대법 “직권남용” 與 “어디 감히”",
+          "url": "https://n.news.naver.com/article/newspaper/020/0003771513?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "김민석 ‘조희대 탄핵 성장통’ 발언 역풍… 당내 “지지율 더 떨어져야 정신 차리나”",
+          "url": "https://n.news.naver.com/article/newspaper/020/0003771505?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "최민희 재심서도 ‘당원권 정지 2년’… 친명-친청 계파 갈등 확전",
+          "url": "https://n.news.naver.com/article/newspaper/020/0003771469?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "李 귀국행사에 한준호 불참… ‘韓 임명-曺 탄핵’ 거리두는 靑",
+          "url": "https://n.news.naver.com/article/newspaper/020/0003771470?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "임웅순 “핵잠 협의 빠르게 진행”… 강금실 “국정원 중요한 건 실력”… 홍익표 “남북 공동이익 찾아야”",
+          "url": "https://n.news.naver.com/article/newspaper/020/0003771471?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "檢미래위 “서해피격 기소 권한남용 확인… 증거기준 못 채우면 공소취소 검토해야”",
+          "url": "https://n.news.naver.com/article/newspaper/020/0003771457?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "대장홍대선 청라 연장 자체 타당성조사",
+          "url": "https://n.news.naver.com/article/newspaper/020/0003771497?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "정치가 내 삶의 전부가 되는 순간… ‘내 편’은 남고 ‘나’는 사라진다[강용수의 철학이 필요할 때]",
+          "url": "https://n.news.naver.com/article/newspaper/020/0003771415?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[한규섭 칼럼]이재명 정부와 거대 여당이 부른 20대의 ‘탈(脫)진보’",
+          "url": "https://n.news.naver.com/article/newspaper/020/0003771424?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "채혈 한번으로 여러 암 동시에 검사… 美FDA 승인",
+          "url": "https://n.news.naver.com/article/newspaper/020/0003771453?date=20261222",
+          "showUrl": false
+        }
+      ],
+      "경향": [
+        {
+          "title": "‘조희대 132쪽 답변서’ 받은 헌재, 탄핵심판 본격 돌입",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490412?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "주간 국정 지지율 첫 20%대···여 원로들 “한준호 정리 필요, 오기로 가면 안돼”",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490431?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "“여론에 마이너스”“기각 시 지도부 총사퇴해야”…김민석 ‘민주주의 성장통’ 발언, 내부서도 역풍",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490402?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "온라인서 현장으로…이 대통령 모교 중앙대도 ‘탄핵 규탄 총회’",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490416?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "법관회의 의장 “대법원장 탄핵, 깊은 유감”…보도자료 공개 대신에 이례적 입장문 낭독",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490400?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "조희대 탄핵 국면에 ‘윤석열·박근혜 파면 불복’ 끼워넣는 국힘",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490398?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "여당 “조희대 12·3 성명서 등 자료 제출” 요구…대법 “탄핵심판 당사자, 직권·권력 남용” 반발",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490397?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "구인난 속 닻 올린 조작기소 특검 “결론 정해놓고 수사 임하지 않을 것”",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490391?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "전문가 “유럽 극우 부상은 기존 좌·우 정당 약화 탓···극우 의제 끌어오지 말아야”[유럽 극우의 부상]",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490430?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "‘한은 이익금, 서민금융 출연’ 타진한 정부…지방 이전 갈등 맞물려 독립성 논란 키워",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490360?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "물가·지지율 지켜라…1분기 전기료 ‘동결’",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490355?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "‘민주화운동 거점’ 문익환 목사 집, 국가유산 된다",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490333?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[김민아 칼럼]이 대통령, ‘한준호 비용’은 가볍지 않습니다",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490272?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[세상 읽기]분열된 민주주의와 파국의 가능성",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490337?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설]대법원장 탄핵 반대에 편승, 윤석열·박근혜 탄핵 문제 삼는 국힘",
+          "url": "https://n.news.naver.com/article/newspaper/032/0003490329?date=20261222",
+          "showUrl": false
+        }
+      ],
+      "한겨레": [
+        {
+          "title": "청와대, 호남·50대 지지층마저 이탈에 “상황 엄중히 보고 있다”",
+          "url": "https://n.news.naver.com/article/newspaper/028/0002837914?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "헌재, 재판관 3명 국외출장 취소하고 조희대 탄핵심판 속도전",
+          "url": "https://n.news.naver.com/article/newspaper/028/0002837921?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "‘이 대통령 모교’ 중앙대 학생총회도 ‘조희대 탄핵 규탄’ 90% 찬성 가결",
+          "url": "https://n.news.naver.com/article/newspaper/028/0002837923?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "조희대 쪽 “탄핵소추권 남용, 각하해야”…민주당 “국회 권한” 반박",
+          "url": "https://n.news.naver.com/article/newspaper/028/0002837924?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "‘검은 넥타이’ 법관 대표들 “대법원장 탄핵소추 유감”…3주 만에 또 입장문",
+          "url": "https://n.news.naver.com/article/newspaper/028/0002837855?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "법사위, ‘국감 증인선서 거부’ 조희대 고발 의결",
+          "url": "https://n.news.naver.com/article/newspaper/028/0002837881?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "한준호, 국회 행안위 첫 출석…‘국정 지지율 하락’ 질문엔 답 안 해",
+          "url": "https://n.news.naver.com/article/newspaper/028/0002837836?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "최민희의 역습 “김민석·송영길 징계 청원”…민주 내부 갈등 격화",
+          "url": "https://n.news.naver.com/article/newspaper/028/0002837862?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "최민희 ‘당원권 2년 정지’ 확정…정청래 “권력횡포”, 친청계도 반발",
+          "url": "https://n.news.naver.com/article/newspaper/028/0002837917?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "국힘 투톱 ‘대여투쟁’ 엇갈린 행보…‘탄핵 공동전선’ 각자도생",
+          "url": "https://n.news.naver.com/article/newspaper/028/0002837912?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "조작기소 특검 수사 대상 ‘사드 기밀유출 혐의’ 정의용·정경두 선고유예",
+          "url": "https://n.news.naver.com/article/newspaper/028/0002837846?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설] 지방 이전 논란, 정부는 ‘불통’ 한은은 ‘특권의식’ 버려야",
+          "url": "https://n.news.naver.com/article/newspaper/028/0002837900?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설] 20%대 추락 지지율, 대통령·여당 ‘쇄신’ 안 하면 길 없다",
+          "url": "https://n.news.naver.com/article/newspaper/028/0002837916?date=20261222",
+          "showUrl": false
+        }
+      ],
+      "국민": [
+        {
+          "title": "“바닥이 어디인지” 위기 자초한 李정부, 네가지 원인",
+          "url": "https://n.news.naver.com/article/newspaper/005/0001892621?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "李사건 적용하려고? 첫 권고안서 ‘공소취소’ 언급한 檢미래위",
+          "url": "https://n.news.naver.com/article/newspaper/005/0001892591?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "최민희 재심 기각… 탄핵 역풍에 내분 격화 ‘풍전등화’ 집권당",
+          "url": "https://n.news.naver.com/article/newspaper/005/0001892577?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "거센 역풍에도… 한동수 “탄핵, 국민 상처 싸매주기 위한 것”",
+          "url": "https://n.news.naver.com/article/newspaper/005/0001892593?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "조희대 측 “헌법수호 아닌 정치적 목적 탄핵… 각하해 달라”",
+          "url": "https://n.news.naver.com/article/newspaper/005/0001892594?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "與 “12·3 회의 자료 달라” 노경필 “직권남용”… 법사위서 충돌",
+          "url": "https://n.news.naver.com/article/newspaper/005/0001892571?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "대학생 95% “탄핵 반대”…23일 대학생 총궐기, 시민 참여 가능",
+          "url": "https://n.news.naver.com/article/newspaper/005/0001892576?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[포토] 반정부 시위 벌이는 헤즈볼라 지지자들",
+          "url": "https://n.news.naver.com/article/newspaper/005/0001892574?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "정부도 없애려던 노무사 3차 면접서 7명 탈락… 전원 불복",
+          "url": "https://n.news.naver.com/article/newspaper/005/0001892586?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "지방 이전 이어 수익금 출연 논란…정부vs한은 2라운드",
+          "url": "https://n.news.naver.com/article/newspaper/005/0001892638?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[돋을새김] 민낯 드러낸 민주당",
+          "url": "https://n.news.naver.com/article/newspaper/005/0001892636?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설] 전직 대표들의 분열 극복 조언… 거꾸로 가는 장동혁",
+          "url": "https://n.news.naver.com/article/newspaper/005/0001892642?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설] 20여년 만의 대학생 가두시위… 입법부 향한 준엄한 경고",
+          "url": "https://n.news.naver.com/article/newspaper/005/0001892643?date=20261222",
+          "showUrl": false
+        }
+      ],
+      "서울": [
+        {
+          "title": "李지지 ‘축’이 무너졌다",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711002?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "‘대통령 모교’ 중앙대 “탄핵 규탄” 2800명 모였다",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711004?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "與·법원행정처 정면충돌… “계엄 회의록 내라” “권력남용”",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003710978?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "진화한 ‘청년 거리정치’… 진영 아닌 사안별 뭉쳐",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711006?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "비판 수위 높인 전국법관대표회의… “대법원장 탄핵소추 깊은 우려·유감”",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711007?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "민주당, 최민희 중징계 확정… 친청계 “정치적 사형선고” 반발",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711011?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "李대통령 마중 나온 김민석… 한준호는 안 나와",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711010?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "“부도덕” 대통령 질타 1년 지났지만… 공공부문 ‘364일 쪼개기 계약’ 여전",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711012?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "檢미래위 “‘서해 공무원 피격’ 공소취소해야”",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711018?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "英 700년 귀족 정치 몰아낸다?… 왕실 ‘헛기침’ 여당도 ‘손사래’[뉴스 프리즘]",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003710979?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "‘무장해제 반발’ 헤즈볼라 반정부 시위서 2명 사망… 종파 분쟁 번지나",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711021?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "석유공사, 재난관리평가 ‘국무총리표창’ 수상",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711066?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[세종로의 아침] 대통령의 SNS와 ‘혁신’이 축구를 만났을 때",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711077?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설] 李 지지율 20%대 고착 우려… 국정 기조 돌아보라는 경고",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711102?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설] 이 시국에 당내 통합은커녕 갈등 키우는 국민의힘",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711101?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[열린세상] 국회의원의 자격, 장관의 자격",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711000?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "한은 이익금을 서민금융에 쓰겠다는 정부… 노조 “이전 논란 이어 독립성 침해”",
+          "url": "https://n.news.naver.com/article/newspaper/081/0003711078?date=20261222",
+          "showUrl": false
+        }
+      ],
+      "세계": [
+        {
+          "title": "“與 탄핵소추권 남용”… 반격 나선 조희대",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184717?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "李 귀국… 한준호 행안장관은 안나와",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184709?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "20%대 지지율에 갇힌 李… 여권 전반 민심이반 가속",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184718?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "검찰미래위, 첫 권고안부터 ‘공소취소’ 명시",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184719?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "최민희 ‘당원권 정지’ 2년 확정…정청래 “가처분 신청할 것”",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184844?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "정부, 한은 이익금 떼 서민금융 출연 검토… 독립성 침해 논란 [뉴스 투데이]",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184721?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "중앙대 2800명 한밤 집결… “권력에 좌우되는 판결엔 정의 없어” [대법원장 탄핵심판]",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184737?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "검은넥타이 맨 법관 대표들 “깊은 우려·유감” [대법원장 탄핵심판]",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184736?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "범여 ‘헌재 재판관 구성 변경’ 법안 법사위 상정 [대법원장 탄핵심판]",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184744?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "김민석 ‘당 기강’ 강조에도… 탄핵 역풍에 ‘실기론’ 확산 [대법원장 탄핵심판]",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184745?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "개혁신당과 손잡았지만… 국힘 대여공세 차질 [대법원장 탄핵심판]",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184746?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "曺측 “실체적 요건 모자란 소추는 무효”… ‘각하’ 주장에 집중 [대법원장 탄핵심판]",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184743?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "한준호 행안위 첫 출석 “국회와 긴밀 소통”",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184720?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "이 와중에 …최민희 “김민석·송영길 징계 청구”",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184741?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "계파 전면전 치닫는 與… 다음 뇌관은 김민석 징계 청원 결과",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184858?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "檢미래위 ‘공소취소’ 기준까지 제시… 조작기소 특검에도 영향?",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184731?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "美 상원, 첨단 AI칩 수출통제 법안 가결… 발효 시 韓도 영향권",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184766?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "윤동윤 前 체신부 장관 별세",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184778?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[주춘렬 칼럼] 곳간 바닥내는 돈 풀기 정치",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184813?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설] “탄핵권한 남용, 숙의·공감 부족”… 대학생 목소리 새겨듣길",
+          "url": "https://n.news.naver.com/article/newspaper/022/0004184817?date=20261222",
+          "showUrl": false
+        }
+      ],
+      "한국": [
+        {
+          "title": "檢미래위 \"서해 사건 기소는 권한남용\"… 李대통령 사건 '공소취소' 길 열리나",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972837?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[속보] 최민희 '당원 자격 정지' 2년 확정… 최고위원직 상실, 총선 출마도 막혀",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972808?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "최민희 최고위원직 상실, 울먹인 정청래… 탄핵 정국에 다시 불붙은 계파 갈등",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972843?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "'조희대 탄핵심판'에 기존 재판 일정까지 미룬 헌재… 재판관 기피·회피 논의",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972791?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "미 의회, 여야 갈등 속 '中 반도체 규제' 만장일치... 韓 기업 미치는 영향은?",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972682?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "검은 넥타이 매고 3주 만에 다시 모인 법관대표들… \"대법원장 탄핵 깊은 우려와 유감\"",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972793?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "지지율 29.3% 받아 든 李… 2030 등 돌린 사이 5060·호남마저 흔들",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972803?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "\"어디 감히 직권남용 얘기를\" 고성 오간 법사위... 민주-법원행정처 정면 충돌",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972743?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "조희대 측 132쪽 답변서 제출 \"헌법 수호가 아닌 정치적 목적 소추... 각하돼야\"",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972821?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "'이 대통령 모교' 중앙대도 曺 탄핵 규탄 결의… 2,803명 참석·찬성 2,521표",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972825?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "\"학생총회요? 안 갔습니다\"... '탄핵 시국' 달아오른 대학가, 또 다른 목소리들",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972846?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[단독] 책임당원 전수조사 나선 국민의힘... 장동혁 당권 강화 일환?",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972848?date=20261222",
+          "showUrl": true
+        },
+        {
+          "title": "조희대 탄핵 반대에 뭉친 보수 인사들… 전당대회 앞 '세 불리기'",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972811?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "與, '조희대 탄핵' 여론 반전 자신하지만… 당내서도 \"설득되겠나\" 회의론 고개",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972796?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "정부 \"GTX 삼성역 철근 누락, 전 과정 미흡… 내년 상반기 무정차 통과\"",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972747?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "닻 올린 조작기소 특검 \"1호 사건 없다… 수사 절차 위반 엄격하게 볼 것\"",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972819?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "혈액검사 갑상선 수치 정상인데 갑상선암이라고?",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972659?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[부고] 윤동윤(전 체신부 장관)씨 별세 외",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972758?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[이태규 칼럼] 역풍은 선거를 기다리지 않는다",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972801?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설] 제1야당을 사당으로 만든 장동혁의 독선",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972833?date=20261222",
+          "showUrl": false
+        },
+        {
+          "title": "[사설] 탄핵 무리수에 국정혼란 고조, 책임지겠다는 이 없는 집권여당",
+          "url": "https://n.news.naver.com/article/newspaper/469/0000972834?date=20261222",
+          "showUrl": false
+        }
+      ]
+    }
   }
 }
